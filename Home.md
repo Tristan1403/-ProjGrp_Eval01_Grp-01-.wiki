@@ -1,4 +1,4 @@
-# commande utiliser les commande dans le ProjGrp_Eval01_Grp-01
+# Les commandes utilise dans le ProjGrp_Eval01_Grp-01
  1. git remote add origin LienDuGitHub git branch -M main git push -u origin main
     - relie le repot local au repot distant
 2. git flow init
